@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RDX.WOOD.CITY — Fine Furniture & Woodwork</title>
+  <meta name="description" content="RDX.WOOD.CITY — Custom beds, sofas, dining tables, wardrobes and premium wood furniture.">
+  <style>
+    :root{
+      --brown:#6b4436;
+      --light:#f8f6f3;
+      --accent:#c99a6b;
+      --dark:#2b2b2b;
+      --maxw:1100px;
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:var(--dark);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#fff 0%, #fbf9f7 100%);}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--brown),var(--accent));display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:18px;text-decoration:none;color:var(--dark);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:18px}
+    .hero-card{background:linear-gradient(180deg, #fff,#fffaf6);padding:28px;border-radius:18px;box-shadow:0 8px 30px rgba(43,43,43,0.06)}
+    h1{margin:0;font-size:32px}
+    p.lead{color:#555;margin-top:8px}
+    .cta{margin-top:18px;display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--brown);color:white}
+    .btn-ghost{background:transparent;border:2px solid var(--brown);color:var(--brown)}
+    .hero-side{border-radius:18px;overflow:hidden}
+    .hero-side img{width:100%;height:100%;display:block;object-fit:cover}
+
+    section{margin-top:28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{background:white;border-radius:12px;padding:14px;box-shadow:0 6px 20px rgba(43,43,43,0.05)}
+    .card img{width:100%;height:170px;object-fit:cover;border-radius:8px}
+    .card h3{margin:10px 0 6px}
+    .card p{margin:0;color:#666;font-size:14px}
+
+    .about{display:flex;gap:20px;align-items:center}
+    .about img{width:360px;height:220px;object-fit:cover;border-radius:12px}
+    footer{margin:36px 0;padding:18px 0;border-top:1px solid #eee}
+
+    /* contact */
+    .contact{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{padding:12px;border-radius:8px;border:1px solid #ddd;font-size:14px}
+    .small{font-size:13px;color:#666}
+
+    /* responsive */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .hero-side{order:-1}
+      .contact{grid-template-columns:1fr}
+      .about{flex-direction:column}
+      .about img{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">RDX</div>
+        <div>
+          <div style="font-weight:800">RDX.WOOD.CITY</div>
+          <div style="font-size:13px;color:#666">Fine Furniture & Custom Woodwork</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <div class="hero">
+        <div class="hero-card">
+          <h1>Premium Handmade Furniture — RDX.WOOD.CITY</h1>
+          <p class="lead">Beds, Sofa sets, Dining tables, Chairs, Office furniture, Wardrobes and custom woodwork — crafted with care using premium solid wood.</p>
+          <div class="cta">
+            <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get a Quote</button>
+            <button class="btn btn-ghost" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">View Products</button>
+          </div>
+
+          <section style="margin-top:18px">
+            <h3>Why choose RDX.WOOD.CITY?</h3>
+            <ul class="small">
+              <li>Custom designs tailored to your space.</li>
+              <li>High-quality solid wood & long-lasting finishes.</li>
+              <li>On-site measurement and installation available.</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="hero-side">
+          <!-- Replace this image with your own product photo -->
+          <img src="your-image.jpg" alt="wood furniture">
+        </div>
+      </div>
+
+      <section id="products">
+        <h2>Our Products</h2>
+        <p class="small">Full range — handcrafted and ready to customize.</p>
+        <!-- Replace these product images with your own file names -->
+        <div class="grid" style="margin-top:12px">
+          <div class="card">
+            <img src="your-bed.jpg" alt="Beds">
+            <h3>Beds</h3>
+            <p>Sturdy, stylish bedframes — single to king size with storage options.</p>
+          </div>
+
+          <div class="card">
+            <img src="your-sofa.jpg" alt="Sofa sets">
+            <h3>Sofa Sets</h3>
+            <p>Comfortable sofa sets with hardwood frames and quality upholstery.</p>
+          </div>
+
+          <div class="card">
+            <img src="your-dining.jpg" alt="Dining tables">
+            <h3>Dining Tables</h3>
+            <p>Elegant dining tables in various sizes and finishes.</p>
+          </div>
+
+          <div class="card">
+            <img src="your-chair.jpg" alt="Chairs">
+            <h3>Chairs</h3>
+            <p>Dining chairs, accent chairs and ergonomic office chairs.</p>
+          </div>
+
+          <div class="card">
+            <img src="your-office.jpg" alt="Office furniture">
+            <h3>Office Furniture</h3>
+            <p>Desks, shelving units and complete office sets for productivity.</p>
+          </div>
+
+          <div class="card">
+            <img src="your-wardrobe.jpg" alt="Wardrobes">
+            <h3>Wardrobes</h3>
+            <p>Custom wardrobes with sliding or hinged doors, built to fit your space.</p>
+          </div>
+
+          <div class="card">
+            <img src="your-custom.jpg" alt="Custom wood work">
+            <h3>Custom Wood Work</h3>
+            <p>Unique, made-to-order pieces — from TV units to carved accents.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about"" class="about">
+        <div>
+          <h2>About RDX.WOOD.CITY</h2>
+          <p class="small">At RDX.WOOD.CITY we combine traditional craftsmanship with modern design. Family-run workshop, quick turnaround, and dedicated after-sales support.</p>
+
+          <ul class="small" style="margin-top:10px">
+            <li>Free site visit & measurement</li>
+            <li>3-year warranty on structural defects</li>
+            <li>Delivery & installation across your city</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1505691723518-36a2b21d4d65?q=80&w=1200&auto=format&fit=crop&sat=-100" alt="workshop">
+      </section>
+
+      <section id="contact">
+        <h2>Contact Us</h2>
+        <p class="small">Send details and we'll reply with a quote. Or call/WhatsApp at <strong><a href="https://wa.me/YOURNUMBER">YOUR NUMBER</a></strong></p>
+
+        <div class="contact" style="margin-top:12px">
+          <form onsubmit="sendForm(event)">
+            <input type="text" id="name" placeholder="Your name" required>
+            <input type="email" id="email" placeholder="Email address" required>
+            <input type="text" id="phone" placeholder="Phone / WhatsApp" required>
+            <input type="text" id="project" placeholder="What do you need? (e.g. 1 queen bed + 1 wardrobe)" required>
+            <textarea id="message" rows="4" placeholder="Additional details (dimensions, finish, budget)"></textarea>
+            <div style="display:flex;gap:10px;align-items:center">
+              <button class="btn btn-primary" type="submit">Send Request</button>
+              <a class="btn btn-ghost" href="mailto:youremail@example.com">Email Us</a>
+            </div>
+            <div id="formMsg" class="small" style="margin-top:6px;color:green"></div>
+          </form>
+
+          <div style="padding:12px;background:#fff;border-radius:12px;box-shadow:0 6px 20px rgba(43,43,43,0.04)">
+            <h3>Quick info</h3>
+            <p class="small"><strong>Location:</strong> Your City — replace with address</p>
+            <p class="small"><strong>Working hours:</strong> Mon–Sat 9:00–18:00</p>
+            <p class="small"><strong>Follow us:</strong> 
+              <a href="https://facebook.com/yourpage">Facebook</a> |
+              <a href="https://instagram.com/yourpage">Instagram</a> |
+              <a href="https://wa.me/YOURNUMBER">WhatsApp</a>
+            </p>
+            <div style="height:12px"></div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18" style="width:100%;height:200px;border:0;border-radius:8px" allowfullscreen="" loading="lazy"></iframe>
+          </div>;background:#fff;border-radius:12px;box-shadow:0 6px 20px rgba(43,43,43,0.04)">
+            <h3>Quick info</h3>
+            <p class="small"><strong>Location:</strong> Your City — replace with address</p>
+            <p class="small"><strong>Working hours:</strong> Mon–Sat 9:00–18:00</p>
+            <p class="small"><strong>Follow us:</strong> Facebook | Instagram | WhatsApp</p>
+            <div style="height:12px"></div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18" style="width:100%;height:200px;border:0;border-radius:8px" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div style="font-weight:700">RDX.WOOD.CITY</div>
+        <div class="small">© <span id="year"></span> RDX.WOOD.CITY — All rights reserved</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function sendForm(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const project=document.getElementById('project').value.trim();
+      // This demo form does not send to a server. Replace with your backend or use a mailto or form endpoint.
+      const msg = 'Thank you '+name+" — we received your request for: "+project+". We'll contact you soon.";
+      document.getElementById('formMsg').textContent = msg;
+      // reset after short delay
+      setTimeout(()=>{document.querySelector('form').reset();},2000);
+    }
+  </script>
+  
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/YOURNUMBER" style="position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:14px 18px;border-radius:50%;font-size:22px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.2);z-index:999">💬</a>
+
+<!-- Daraz Button (Footer Section) -->
+<div style="position:fixed;bottom:20px;left:20px;z-index:999">
+  <a href="YOUR_DARAZ_LINK" style="background:#ff6600;color:white;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.2);">🛒 Visit Daraz Shop</a>
+</div>
+
+<!-- Order Now Popup -->
+<div id="orderPopup" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);backdrop-filter:blur(4px);z-index:1000;align-items:center;justify-content:center;">
+  <div style="background:white;padding:20px;border-radius:12px;max-width:360px;width:90%;box-shadow:0 8px 30px rgba(0,0,0,0.2);">
+    <h3>Order Now</h3>
+    <p class="small">Fill your details and we will contact you.</p>
+    <input type="text" placeholder="Your Name" style="width:100%;padding:10px;margin-top:10px;border-radius:8px;border:1px solid #ccc">
+    <input type="text" placeholder="Your Number" style="width:100%;padding:10px;margin-top:10px;border-radius:8px;border:1px solid #ccc">
+    <textarea placeholder="What do you want to order?" style="width:100%;padding:10px;margin-top:10px;border-radius:8px;border:1px solid #ccc"></textarea>
+    <button onclick="closeOrder()" style="margin-top:12px;padding:10px 18px;background:#6b4436;color:white;border:0;border-radius:8px;width:100%">Send</button>
+  </div>
+</div>
+
+<!-- Order Now Button (Floating) -->
+<button onclick="openOrder()" style="position:fixed;bottom:80px;right:20px;background:#6b4436;color:white;padding:12px 18px;border-radius:50px;border:0;font-weight:700;z-index:999;box-shadow:0 4px 12px rgba(0,0,0,0.25)">Order Now</button>
+
+<script>
+function openOrder(){ document.getElementById('orderPopup').style.display='flex'; }
+function closeOrder(){ document.getElementById('orderPopup').style.display='none'; }
+</script>
+
+</body>
+</html>
